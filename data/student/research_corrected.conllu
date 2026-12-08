@@ -1,0 +1,681 @@
+# sent_id = rs01
+# text = Domain Name System  ) — это иерархическая децентрализованная система именования для интернет-ресурсов подключённых к Интернет, которая ведёт список доменных имён вместе с их числовыми IP-адресами или местонахождениями.
+1	Domain	domain	X	_	Foreign=Yes	9	nsubj	_	_
+2	Name	name	X	_	Foreign=Yes	1	flat:foreign	_	_
+3	System	system	X	_	Foreign=Yes	1	flat:foreign	_	_
+4	)	)	PUNCT	_	_	1	punct	_	_
+5	—	—	PUNCT	_	_	1	punct	_	_
+6	это	это	PART	_	_	9	expl	_	_
+7	иерархическая	иерархический	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+8	децентрализованная	децентрализованный	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	система	система	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+10	именования	именование	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	9	nmod	_	_
+11	для	для	ADP	_	_	10	case	_	_
+12	интернет	интернет	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+13	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+14	ресурсов	ресурсов	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	10	nmod	_	_
+15	подключённых	подключить	VERB	_	Aspect=Perf|Case=Gen|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	14	acl	_	_
+16	к	к	ADP	_	_	17	case	_	_
+17	Интернет	интернет	PROPN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	которая	которая	PRON	_	Case=Nom|Gender=Fem|Number=Sing	20	nsubj	_	_
+20	ведёт	ведёт	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=Third|Tense=Fut|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+21	список	список	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	20	obj	_	_
+22	доменных	доменный	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	23	amod	_	_
+23	имён	имён	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	21	nmod	_	_
+24	вместе	вместе	ADV	_	Degree=Pos	20	advmod	_	_
+25	с	с	ADP	_	_	30	case	_	_
+26	их	они	DET	_	_	30	det	_	_
+27	числовыми	числовой	ADJ	_	Case=Ins|Degree=Pos|Number=Plur	30	amod	_	_
+28	IP	ip	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	30	compound	_	SpaceAfter=No
+29	-	-	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	30	punct	_	SpaceAfter=No
+30	адресами	адрес	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	20	obl	_	_
+31	или	или	CCONJ	_	_	32	cc	_	_
+32	местонахождениями	местонахождение	NOUN	_	Animacy=Inan|Case=Ins|Gender=Neut|Number=Plur	30	conj	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	9	punct	_	SpaceAfter=No
+
+# sent_id = rs02
+# text = DNS позволяет перевести простое запоминаемое имя хоста в IP-адрес.
+1	DNS	dns	PROPN	_	Foreign=Yes	2	nsubj	_	_
+2	позволяет	позволять	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	перевести	перевести	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	2	xcomp	_	_
+4	простое	простой	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+5	запоминаемое	запоминаемое	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	имя	имя	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	3	obj	_	_
+7	хоста	хост	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	_
+8	в	в	ADP	_	_	11	case	_	_
+9	IP	ip	PROPN	_	Foreign=Yes	11	compound	_	SpaceAfter=No
+10	-	-	PROPN	_	Foreign=Yes	11	punct	_	SpaceAfter=No
+11	адрес	адрес	PROPN	_	Foreign=Yes	3	obl	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No
+
+# sent_id = rs03
+# text = DNS lookup   (Поиск DNS) — это процесс с помощью которого от DNS-сервер возвращается DNS запись, необходимая для нахождения конкретного компьютерного сервиса в Интернет или частной сети.
+1	DNS	dns	X	_	Foreign=Yes	9	nsubj	_	_
+2	lookup	lookup	X	_	Foreign=Yes	1	flat:foreign	_	_
+3	(	(	PUNCT	_	_	4	punct	_	SpaceAfter=No
+4	Поиск	поиск	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	1	appos	_	_
+5	DNS	dns	PROPN	_	Foreign=Yes	4	appos	_	SpaceAfter=No
+6	)	)	PUNCT	_	_	4	punct	_	_
+7	—	—	PUNCT	_	_	1	punct	_	_
+8	это	это	PART	_	_	9	expl	_	_
+9	процесс	процесс	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+10	с	с	ADP	_	_	12	case	_	_
+11	помощью	помощь	NOUN	_	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	10	fixed	_	_
+12	которого	которого	PRON	_	Case=Gen|Gender=Masc|Number=Sing	17	obl	_	_
+13	от	от	ADP	_	_	16	case	_	_
+14	DNS	dns	PROPN	_	Foreign=Yes	16	compound	_	SpaceAfter=No
+15	-	-	PROPN	_	Foreign=Yes	16	punct	_	SpaceAfter=No
+16	сервер	сервер	PROPN	_	Foreign=Yes	17	obl	_	_
+17	возвращается	возвращаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Mid	9	acl:relcl	_	_
+18	DNS	dns	PROPN	_	Foreign=Yes	19	compound	_	_
+19	запись	запись	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	17	nsubj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	21	punct	_	_
+21	необходимая	необходимый	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+22	для	для	ADP	_	_	23	case	_	_
+23	нахождения	нахождение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	21	obl	_	_
+24	конкретного	конкретный	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+25	компьютерного	компьютерный	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	сервиса	сервис	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	23	nmod	_	_
+27	в	в	ADP	_	_	28	case	_	_
+28	Интернет	интернет	PROPN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	26	nmod	_	_
+29	или	или	CCONJ	_	_	31	cc	_	_
+30	частной	частный	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	31	amod	_	_
+31	сети	сеть	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	28	conj	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	9	punct	_	SpaceAfter=No
+
+# sent_id = rs04
+# text = Reverse DNS lookup   (rDNS,  обратный просмотр DNS ) — это метод запроса к DNS для определения доменного имени по его IP-адресу.
+1	Reverse	reverse	X	_	Foreign=Yes	13	nsubj	_	_
+2	DNS	dns	X	_	Foreign=Yes	1	flat:foreign	_	_
+3	lookup	lookup	X	_	Foreign=Yes	1	flat:foreign	_	_
+4	(	(	PUNCT	_	_	5	punct	_	SpaceAfter=No
+5	rDNS	rdns	PROPN	_	Foreign=Yes	1	appos	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	обратный	обратный	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	просмотр	просмотр	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	obj	_	_
+9	DNS	dns	PROPN	_	Foreign=Yes	8	nmod	_	_
+10	)	)	PUNCT	_	_	5	punct	_	_
+11	—	—	PUNCT	_	_	1	punct	_	_
+12	это	это	PART	_	_	13	expl	_	_
+13	метод	метод	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+14	запроса	запрос	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	_
+15	к	к	ADP	_	_	16	case	_	_
+16	DNS	dns	PROPN	_	Foreign=Yes	14	nmod	_	_
+17	для	для	ADP	_	_	18	case	_	_
+18	определения	определение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	14	nmod	_	_
+19	доменного	доменный	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	имени	имя	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	18	nmod	_	_
+21	по	по	ADP	_	_	25	case	_	_
+22	его	он	DET	_	_	25	det	_	_
+23	IP	ip	PROPN	_	Foreign=Yes	25	compound	_	SpaceAfter=No
+24	-	-	PROPN	_	Foreign=Yes	25	punct	_	SpaceAfter=No
+25	адресу	адрес	PROPN	_	Foreign=Yes	18	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	13	punct	_	SpaceAfter=No
+
+# sent_id = rs05
+# text = Uniform Resource Locator ) — это строка, определяющая расположение ресурса (например, веб-страницы, изображения или видео) в Интернете.
+1	Uniform	uniform	X	_	Foreign=Yes	7	nsubj	_	_
+2	Resource	resource	X	_	Foreign=Yes	1	flat:foreign	_	_
+3	Locator	locator	X	_	Foreign=Yes	1	flat:foreign	_	_
+4	)	)	PUNCT	_	_	1	punct	_	_
+5	—	—	PUNCT	_	_	1	punct	_	_
+6	это	это	PART	_	_	7	expl	_	_
+7	строка	строка	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	определяющая	определять	VERB	_	Aspect=Imp|Case=Nom|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	7	acl	_	_
+10	расположение	расположение	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	9	obj	_	_
+11	ресурса	ресурс	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	_
+12	(	(	PUNCT	_	_	17	punct	_	SpaceAfter=No
+13	например	например	ADV	_	Degree=Pos	17	advmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	13	punct	_	_
+15	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	17	compound	_	SpaceAfter=No
+16	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	17	punct	_	SpaceAfter=No
+17	страницы	страницы	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	19	punct	_	_
+19	изображения	изображение	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	11	conj	_	_
+20	или	или	CCONJ	_	_	21	cc	_	_
+21	видео	видео	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	11	conj	_	SpaceAfter=No
+22	)	)	PUNCT	_	_	7	punct	_	_
+23	в	в	ADP	_	_	24	case	_	_
+24	Интернете	интернет	PROPN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No
+
+# sent_id = rs06
+# text = HyperText Markup Language — «язык гипертекстовой разметки») — язык разметки, определяющий структуру веб-страниц.
+1	HyperText	hypertext	X	_	Foreign=Yes	6	nsubj	_	_
+2	Markup	markup	X	_	Foreign=Yes	1	flat:foreign	_	_
+3	Language	language	X	_	Foreign=Yes	1	flat:foreign	_	_
+4	—	—	PUNCT	_	_	6	punct	_	_
+5	«	"	PUNCT	_	_	6	punct	_	SpaceAfter=No
+6	язык	язык	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+7	гипертекстовой	гипертекстовый	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	разметки	разметка	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	»	"	PUNCT	_	_	6	punct	_	SpaceAfter=No
+10	)	)	PUNCT	_	_	6	punct	_	_
+11	—	—	PUNCT	_	_	12	punct	_	_
+12	язык	язык	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	appos	_	_
+13	разметки	разметка	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	определяющий	определять	VERB	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	12	acl	_	_
+16	структуру	структура	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	15	obj	_	_
+17	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	19	compound	_	SpaceAfter=No
+18	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	19	punct	_	SpaceAfter=No
+19	страниц	страниц	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+
+# sent_id = rs07
+# text = Адресом целевого сетевого устройства будет ближайший DNS-сервер (DNS — Domain Name System).
+1	Адресом	адрес	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	0	root	_	_
+2	целевого	целевой	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+3	сетевого	сетевой	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	устройства	устройство	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	1	nmod	_	_
+5	будет	быть	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+6	ближайший	близкий	ADJ	_	Case=Nom|Degree=Sup|Gender=Masc|Number=Sing	9	amod	_	_
+7	DNS	dns	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	compound	_	SpaceAfter=No
+8	-	-	PROPN	_	Foreign=Yes	9	punct	_	SpaceAfter=No
+9	сервер	сервер	PROPN	_	Foreign=Yes	1	nsubj	_	_
+10	(	(	PUNCT	_	_	11	punct	_	SpaceAfter=No
+11	DNS	dns	PROPN	_	Foreign=Yes	1	appos	_	_
+12	—	—	PUNCT	_	_	13	punct	_	_
+13	Domain	domain	X	_	Foreign=Yes	11	flat:foreign	_	_
+14	Name	name	X	_	Foreign=Yes	13	flat:foreign	_	_
+15	System	system	X	_	Foreign=Yes	13	flat:foreign	_	SpaceAfter=No
+16	)	)	PUNCT	_	_	11	punct	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No
+
+# sent_id = rs08
+# text = DNS-сервер — это специальный сервер, который знает, на каких сетевых адресах расположен сайт.
+1	DNS	dns	PROPN	_	Foreign=Yes	3	compound	_	SpaceAfter=No
+2	-	-	PROPN	_	Foreign=Yes	3	punct	_	SpaceAfter=No
+3	сервер	сервер	PROPN	_	Foreign=Yes	7	nsubj	_	_
+4	—	—	PUNCT	_	_	3	punct	_	_
+5	это	это	PART	_	_	7	expl	_	_
+6	специальный	специальный	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	сервер	сервер	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	который	который	PRON	_	Case=Nom|Gender=Masc|Number=Sing	10	nsubj	_	_
+10	знает	знать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	16	punct	_	_
+12	на	на	ADP	_	_	15	case	_	_
+13	каких	какой	DET	_	Case=Loc|Number=Plur	15	det	_	_
+14	сетевых	сетевой	ADJ	_	Case=Loc|Degree=Pos|Number=Plur	15	amod	_	_
+15	адресах	адрес	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	16	obl	_	_
+16	расположен	расположен	ADJ	_	Degree=Pos|Gender=Masc|Number=Sing|StyleVariant=Short	10	ccomp	_	_
+17	сайт	сайт	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	16	nsubj	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No
+
+# sent_id = rs09
+# text = DNS-сервер меняет адрес целевого сетевого устройства на адрес сервера, на котором расположен запрашиваемый пользователем сайт, и отправляет пакеты дальше по сети.
+1	DNS	dns	PROPN	_	Foreign=Yes	3	compound	_	SpaceAfter=No
+2	-	-	PROPN	_	Foreign=Yes	3	punct	_	SpaceAfter=No
+3	сервер	сервер	PROPN	_	Foreign=Yes	4	nsubj	_	_
+4	меняет	менять	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	адрес	адрес	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obj	_	_
+6	целевого	целевой	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+7	сетевого	сетевой	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	устройства	устройство	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	5	nmod	_	_
+9	на	на	ADP	_	_	10	case	_	_
+10	адрес	адрес	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obl	_	_
+11	сервера	сервер	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	на	на	ADP	_	_	14	case	_	_
+14	котором	котором	PRON	_	Case=Loc|Gender=Masc|Number=Sing	15	obl	_	_
+15	расположен	расположен	ADJ	_	Degree=Pos|Gender=Masc|Number=Sing|StyleVariant=Short	11	acl:relcl	_	_
+16	запрашиваемый	запрашивать	VERB	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	18	acl	_	_
+17	пользователем	пользователь	NOUN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	16	obl:agent	_	_
+18	сайт	сайт	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	15	nsubj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	21	punct	_	_
+20	и	и	CCONJ	_	_	21	cc	_	_
+21	отправляет	отправлять	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+22	пакеты	пакет	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	21	obj	_	_
+23	дальше	далёкий	ADV	_	Degree=Cmp	21	advmod	_	_
+24	по	по	ADP	_	_	25	case	_	_
+25	сети	сеть	NOUN	_	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	23	obl	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No
+
+# sent_id = rs10
+# text = Запрос в виде пакетов доходит до сетевой службы сервера, собирается из пакетов и обращается к веб-серверу.
+1	Запрос	запрос	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+2	в	в	ADP	_	_	4	case	_	_
+3	виде	вид	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	2	fixed	_	_
+4	пакетов	пакет	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	1	nmod	_	_
+5	доходит	доходить	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	до	до	ADP	_	_	8	case	_	_
+7	сетевой	сетевой	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	службы	служба	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	5	obl	_	_
+9	сервера	сервер	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	собирается	собираться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Mid	5	conj	_	_
+12	из	из	ADP	_	_	13	case	_	_
+13	пакетов	пакет	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	11	obl	_	_
+14	и	и	CCONJ	_	_	15	cc	_	_
+15	обращается	обращаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Mid	5	conj	_	_
+16	к	к	ADP	_	_	19	case	_	_
+17	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	19	compound	_	SpaceAfter=No
+18	-	-	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	19	punct	_	SpaceAfter=No
+19	серверу	сервер	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No
+
+# sent_id = rs11
+# text = Веб-сервер по запросу от пользователя формирует ответ — запрашиваемую HTML-страницу.
+1	Веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	compound	_	SpaceAfter=No
+2	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	punct	_	SpaceAfter=No
+3	сервер	сервер	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	_
+4	по	по	ADP	_	_	5	case	_	_
+5	запросу	запрос	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	8	obl	_	_
+6	от	от	ADP	_	_	7	case	_	_
+7	пользователя	пользователь	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	_
+8	формирует	формировать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	ответ	ответ	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	8	obj	_	_
+10	—	—	PUNCT	_	_	14	punct	_	_
+11	запрашиваемую	запрашиваемую	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+12	HTML	html	PROPN	_	Foreign=Yes	14	compound	_	SpaceAfter=No
+13	-	-	PROPN	_	Foreign=Yes	14	punct	_	SpaceAfter=No
+14	страницу	страница	PROPN	_	Foreign=Yes	9	appos	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	8	punct	_	SpaceAfter=No
+
+# sent_id = rs12
+# text = В Интернете это IP-адрес (Internet Protocol — межсетевой протокол).
+1	В	в	ADP	_	_	2	case	_	_
+2	Интернете	интернет	PROPN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+3	это	это	PRON	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	6	nsubj	_	_
+4	IP	ip	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	compound	_	SpaceAfter=No
+5	-	-	PROPN	_	Foreign=Yes	6	punct	_	SpaceAfter=No
+6	адрес	адрес	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+7	(	(	PUNCT	_	_	12	punct	_	SpaceAfter=No
+8	Internet	internet	PROPN	_	Foreign=Yes	12	nsubj	_	_
+9	Protocol	protocol	X	_	Foreign=Yes	8	flat:foreign	_	_
+10	—	—	PUNCT	_	_	12	punct	_	_
+11	межсетевой	межсетевой	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	протокол	протокол	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	appos	_	SpaceAfter=No
+13	)	)	PUNCT	_	_	12	punct	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+
+# sent_id = rs13
+# text = Кроме IP-адреса используются ещё и порты).
+1	Кроме	кроме	ADP	_	_	4	case	_	_
+2	IP	ip	PROPN	_	Foreign=Yes	4	compound	_	SpaceAfter=No
+3	-	-	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	punct	_	SpaceAfter=No
+4	адреса	адрес	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	5	obl	_	_
+5	используются	использоваться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	_
+6	ещё	ещё	ADV	_	Degree=Pos	8	advmod	_	_
+7	и	и	CCONJ	_	_	8	cc	_	_
+8	порты	порт	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	5	nsubj:pass	_	SpaceAfter=No
+9	)	)	PUNCT	_	_	5	punct	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No
+
+# sent_id = rs14
+# text = Протоколы с проверкой целостности данных используются для передачи веб-страниц или файлов.
+1	Протоколы	протокол	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	6	nsubj:pass	_	_
+2	с	с	ADP	_	_	3	case	_	_
+3	проверкой	проверка	NOUN	_	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	1	nmod	_	_
+4	целостности	целостность	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	_
+5	данных	данных	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	4	nmod	_	_
+6	используются	использоваться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	_
+7	для	для	ADP	_	_	8	case	_	_
+8	передачи	передача	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	6	obl	_	_
+9	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	compound	_	SpaceAfter=No
+10	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	punct	_	SpaceAfter=No
+11	страниц	страница	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	8	nmod	_	_
+12	или	или	CCONJ	_	_	13	cc	_	_
+13	файлов	файл	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	11	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+
+# sent_id = rs15
+# text = 📚 Подробнее о том, как защитить пользователей веб-приложений, читайте в статье «Безопасность веб-приложений и распространённые атаки».
+1	📚	📚	PUNCT	_	_	13	punct	_	_
+2	Подробнее	подробный	ADV	_	Degree=Cmp	13	advmod	_	_
+3	о	о	ADP	_	_	4	case	_	_
+4	том	том	PRON	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	2	obl	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	как	как	ADV	_	Degree=Pos	7	advmod	_	_
+7	защитить	защитить	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	4	acl	_	_
+8	пользователей	пользователь	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	7	obj	_	_
+9	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	compound	_	SpaceAfter=No
+10	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	punct	_	SpaceAfter=No
+11	приложений	приложение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	8	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	2	punct	_	_
+13	читайте	читать	VERB	_	Aspect=Imp|Mood=Imp|Number=Plur|Person=Second|VerbForm=Fin|Voice=Act	0	root	_	_
+14	в	в	ADP	_	_	15	case	_	_
+15	статье	статья	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	13	obl	_	_
+16	«	"	PUNCT	_	_	17	punct	_	SpaceAfter=No
+17	Безопасность	безопасность	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	15	appos	_	_
+18	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	20	compound	_	SpaceAfter=No
+19	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	20	punct	_	SpaceAfter=No
+20	приложений	приложение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	17	nmod	_	_
+21	и	и	CCONJ	_	_	23	cc	_	_
+22	распространённые	распространить	VERB	_	Aspect=Perf|Case=Nom|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	23	amod	_	_
+23	атаки	атака	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	17	conj	_	SpaceAfter=No
+24	»	"	PUNCT	_	_	17	punct	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	13	punct	_	SpaceAfter=No
+
+# sent_id = rs16
+# text = Сетевые сервисы — это конкретные приложения, службы, демоны, которые работают в качестве поставщика данных: веб-серверы, серверы для обмена электронной почтой, серверы сообщений для мессенджеров, FTP-серверы, VPN-серверы, серверы для IP-телефонии и прочее.
+1	Сетевые	сетевой	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	2	amod	_	_
+2	сервисы	сервис	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	6	nsubj	_	_
+3	—	—	PUNCT	_	_	2	punct	_	_
+4	это	это	PART	_	_	6	expl	_	_
+5	конкретные	конкретный	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	6	amod	_	_
+6	приложения	приложение	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	службы	служба	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	демоны	демон	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	6	conj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	которые	которые	PRON	_	Case=Nom|Number=Plur	13	nsubj	_	_
+13	работают	работать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+14	в	в	ADP	_	_	16	case	_	_
+15	качестве	качество	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	14	fixed	_	_
+16	поставщика	поставщик	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	13	obl	_	_
+17	данных	данных	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	16	nmod	_	SpaceAfter=No
+18	:	:	PUNCT	_	_	21	punct	_	_
+19	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	21	compound	_	SpaceAfter=No
+20	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	21	punct	_	SpaceAfter=No
+21	серверы	серверы	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	conj	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	23	punct	_	_
+23	серверы	сервер	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	6	conj	_	_
+24	для	для	ADP	_	_	25	case	_	_
+25	обмена	обмен	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	23	nmod	_	_
+26	электронной	электронный	ADJ	_	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	27	amod	_	_
+27	почтой	почта	NOUN	_	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	25	nmod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	29	punct	_	_
+29	серверы	сервер	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	6	conj	_	_
+30	сообщений	сообщение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	29	nmod	_	_
+31	для	для	ADP	_	_	32	case	_	_
+32	мессенджеров	мессенджер	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	30	nmod	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	34	punct	_	_
+34	FTP	ftp	PROPN	_	Foreign=Yes	6	conj	_	SpaceAfter=No
+35	-	-	PROPN	_	Foreign=Yes	6	conj	_	SpaceAfter=No
+36	серверы	сервер	PROPN	_	Foreign=Yes	6	compound	_	SpaceAfter=No
+37	,	,	PUNCT	_	_	38	punct	_	_
+38	VPN	vpn	PROPN	_	Foreign=Yes	6	conj	_	SpaceAfter=No
+39	-	-	PROPN	_	Foreign=Yes	6	conj	_	SpaceAfter=No
+40	серверы	сервер	PROPN	_	Foreign=Yes	6	compound	_	SpaceAfter=No
+41	,	,	PUNCT	_	_	42	punct	_	_
+42	серверы	сервер	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	6	conj	_	_
+43	для	для	ADP	_	_	42	case	_	_
+44	IP	ip	PROPN	_	Foreign=Yes	42	nmod	_	SpaceAfter=No
+45	-	-	PROPN	_	Foreign=Yes	42	nmod	_	SpaceAfter=No
+46	телефонии	телефония	PROPN	_	Foreign=Yes	42	nmod	_	_
+47	и	и	CCONJ	_	_	48	cc	_	_
+48	прочее	прочее	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	6	conj	_	SpaceAfter=No
+49	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+
+# sent_id = rs17
+# text = Например, в браузере для передачи веб-страниц через протокол HTTPS по умолчанию используется порт 443, то есть    и    эквивалентны.
+1	Например	например	ADV	_	Degree=Pos	15	parataxis	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	в	в	ADP	_	_	4	case	_	_
+4	браузере	браузер	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	15	obl	_	_
+5	для	для	ADP	_	_	6	case	_	_
+6	передачи	передача	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	4	nmod	_	_
+7	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	compound	_	SpaceAfter=No
+8	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	punct	_	SpaceAfter=No
+9	страниц	страница	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	6	nmod	_	_
+10	через	через	ADP	_	_	11	case	_	_
+11	протокол	протокол	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	6	nmod	_	_
+12	HTTPS	https	PROPN	_	Foreign=Yes	11	appos	_	_
+13	по	по	ADP	_	_	14	case	_	_
+14	умолчанию	умолчание	NOUN	_	Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing	15	obl	_	_
+15	используется	использоваться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	_
+16	порт	порт	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	15	nsubj:pass	_	_
+17	443	443	NUM	_	_	16	appos	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	22	punct	_	_
+19	то	то	SCONJ	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	22	mark	_	_
+20	есть	быть	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	19	fixed	_	_
+21	и	и	CCONJ	_	_	22	advmod	_	_
+22	эквивалентны	эквивалентный	ADJ	_	Degree=Pos|Number=Plur|StyleVariant=Short	15	parataxis	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	15	punct	_	SpaceAfter=No
+
+# sent_id = rs18
+# text = Например, локальные веб-серверы запускают на порте 8080 или 8000.
+1	Например	например	ADV	_	Degree=Pos	7	parataxis	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	локальные	локальный	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	6	amod	_	_
+4	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	6	compound	_	SpaceAfter=No
+5	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	punct	_	SpaceAfter=No
+6	серверы	серверы	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	7	obj	_	_
+7	запускают	запускать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	на	на	ADP	_	_	9	case	_	_
+9	порте	порт	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	obl	_	_
+10	8080	8080	NUM	_	_	9	appos	_	_
+11	или	или	CCONJ	_	_	12	cc	_	_
+12	8000	8000	NUM	_	_	10	conj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No
+
+# sent_id = rs19
+# text = В выводе этой команды будет отображена таблица со всеми открытыми на данный момент соединениями с указанием протокола передачи данных, состояния этого соединения, IP-адресов и портов источника и адресата.
+1	В	в	ADP	_	_	2	case	_	_
+2	выводе	вывод	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+3	этой	этот	DET	_	Case=Gen|Gender=Fem|Number=Sing	4	det	_	_
+4	команды	команда	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	2	nmod	_	_
+5	будет	быть	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	отображена	отобразить	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|StyleVariant=Short|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	_
+7	таблица	таблица	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	6	nsubj:pass	_	_
+8	со	со	ADP	_	_	14	case	_	_
+9	всеми	весь	DET	_	Case=Ins|Number=Plur	14	det	_	_
+10	открытыми	открытый	ADJ	_	Case=Ins|Degree=Pos|Number=Plur	14	acl	_	_
+11	на	на	ADP	_	_	13	case	_	_
+12	данный	данный	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	момент	момент	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	10	obl	_	_
+14	соединениями	соединение	NOUN	_	Animacy=Inan|Case=Ins|Gender=Neut|Number=Plur	7	nmod	_	_
+15	с	с	ADP	_	_	16	case	_	_
+16	указанием	указание	NOUN	_	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	14	nmod	_	_
+17	протокола	протокол	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	16	nmod	_	_
+18	передачи	передача	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	17	nmod	_	_
+19	данных	данных	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	18	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	21	punct	_	_
+21	состояния	состояние	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	17	conj	_	_
+22	этого	это	DET	_	Case=Gen|Gender=Neut|Number=Sing	23	det	_	_
+23	соединения	соединение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	27	punct	_	_
+25	IP	ip	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	27	compound	_	SpaceAfter=No
+26	-	-	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	27	punct	_	SpaceAfter=No
+27	адресов	адрес	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	17	conj	_	_
+28	и	и	CCONJ	_	_	29	cc	_	_
+29	портов	порт	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	17	conj	_	_
+30	источника	источник	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	29	nmod	_	_
+31	и	и	CCONJ	_	_	32	cc	_	_
+32	адресата	адресат	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	30	conj	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+
+# sent_id = rs20
+# text = Пару IP-адресов источника и адресата с указанием соответствующих сетевому сервису портов называют маршрутом.
+1	Пару	пара	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	14	obj	_	_
+2	IP	ip	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	4	compound	_	SpaceAfter=No
+3	-	-	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	4	punct	_	SpaceAfter=No
+4	адресов	адрес	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	1	nmod	_	_
+5	источника	источник	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	_
+6	и	и	CCONJ	_	_	7	cc	_	_
+7	адресата	адресата	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	5	conj	_	_
+8	с	с	ADP	_	_	9	case	_	_
+9	указанием	указание	NOUN	_	Animacy=Inan|Case=Ins|Gender=Neut|Number=Sing	1	nmod	_	_
+10	соответствующих	соответствовать	VERB	_	Aspect=Imp|Case=Gen|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	13	acl	_	_
+11	сетевому	сетевой	ADJ	_	Case=Dat|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	сервису	сервис	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	10	iobj	_	_
+13	портов	порт	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	9	nmod	_	_
+14	называют	называть	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+15	маршрутом	маршрут	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	14	xcomp	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	14	punct	_	SpaceAfter=No
+
+# sent_id = rs21
+# text = На основе маршрутов, сформированных на сетевых устройствах, пакеты и находят адресата, IP-адрес целевого сервера, компьютера пользователя, любого устройства в Интернете.
+1	На	на	ADP	_	_	2	case	_	_
+2	основе	основа	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	12	obl	_	_
+3	маршрутов	маршрут	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	2	nmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	сформированных	сформировать	VERB	_	Aspect=Perf|Case=Gen|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	3	acl	_	_
+6	на	на	ADP	_	_	8	case	_	_
+7	сетевых	сетевой	ADJ	_	Case=Loc|Degree=Pos|Number=Plur	8	amod	_	_
+8	устройствах	устройство	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Plur	5	obl	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	пакеты	пакет	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	12	nsubj	_	_
+11	и	и	CCONJ	_	_	12	cc	_	_
+12	находят	находить	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	адресата	адресат	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	12	obj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	IP	ip	PROPN	_	Foreign=Yes	17	compound	_	SpaceAfter=No
+16	-	-	PROPN	_	Foreign=Yes	17	punct	_	SpaceAfter=No
+17	адрес	адрес	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	13	appos	_	_
+18	целевого	целевой	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	сервера	сервер	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	21	punct	_	_
+21	компьютера	компьютер	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	19	conj	_	_
+22	пользователя	пользователь	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	любого	любой	DET	_	Case=Gen|Gender=Neut|Number=Sing	25	det	_	_
+25	устройства	устройство	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	19	conj	_	_
+26	в	в	ADP	_	_	27	case	_	_
+27	Интернете	интернет	PROPN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	25	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	12	punct	_	SpaceAfter=No
+
+# sent_id = rs22
+# text = Для быстродействия веб-приложения важен детальный анализ не только структуры сети, но и пакетов, которые передаются по сети.
+1	Для	Для	ADP	_	_	2	case	_	_
+2	быстродействия	быстродействие	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	6	obl	_	_
+3	веб	веб	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	5	compound	_	SpaceAfter=No
+4	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	punct	_	SpaceAfter=No
+5	приложения	приложение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	2	nmod	_	_
+6	важен	важный	ADJ	_	Degree=Pos|Gender=Masc|Number=Sing|StyleVariant=Short	0	root	_	_
+7	детальный	детальный	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	анализ	анализ	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+9	не	не	PART	_	Polarity=Neg	11	cc	_	_
+10	только	только	PART	_	_	9	fixed	_	_
+11	структуры	структура	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	8	nmod	_	_
+12	сети	сеть	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	16	punct	_	_
+14	но	но	CCONJ	_	_	16	cc	_	_
+15	и	и	CCONJ	_	_	14	fixed	_	_
+16	пакетов	пакет	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	11	conj	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	19	punct	_	_
+18	которые	которые	PRON	_	Case=Nom|Number=Plur	19	nsubj	_	_
+19	передаются	передаваться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Mid	16	acl:relcl	_	_
+20	по	по	ADP	_	_	21	case	_	_
+21	сети	сеть	NOUN	_	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	19	obl	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+
+# sent_id = rs23
+# text = У каждого сайта есть IP-адрес (или адреса), например,  .
+1	У	у	ADP	_	_	3	case	_	_
+2	каждого	каждый	DET	_	Case=Gen|Gender=Masc|Number=Sing	3	det	_	_
+3	сайта	сайт	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	obl	_	_
+4	есть	быть	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	IP	ip	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	7	compound	_	SpaceAfter=No
+6	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	7	punct	_	SpaceAfter=No
+7	адрес	адрес	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+8	(	(	PUNCT	_	_	10	punct	_	SpaceAfter=No
+9	или	или	CCONJ	_	_	10	cc	_	_
+10	адреса	адрес	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	7	parataxis	_	SpaceAfter=No
+11	)	)	PUNCT	_	_	10	punct	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	_	_
+13	например	например	ADV	_	Degree=Pos	4	parataxis	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	13	punct	_	_
+15	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No
+
+# sent_id = rs24
+# text = DNS — это сервисы, которые связывают IP-адреса с понятными людям названиями, словно приложение телефонной книги на смартфоне соединяет номер телефона и имя человека.
+1	DNS	dns	PROPN	_	Foreign=Yes	4	nsubj	_	_
+2	—	—	PUNCT	_	_	1	punct	_	_
+3	это	это	PART	_	_	4	expl	_	_
+4	сервисы	сервис	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	которые	которые	PRON	_	Case=Nom|Number=Plur	7	nsubj	_	_
+7	связывают	связывать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+8	IP	ip	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	10	compound	_	SpaceAfter=No
+9	-	-	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	10	punct	_	SpaceAfter=No
+10	адреса	адрес	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	7	obj	_	_
+11	с	с	ADP	_	_	14	case	_	_
+12	понятными	понятными	VERB	_	Aspect=Perf|Case=Ins|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	14	amod	_	_
+13	людям	человек	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	12	iobj	_	_
+14	названиями	название	NOUN	_	Animacy=Inan|Case=Ins|Gender=Neut|Number=Plur	7	obl	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	22	punct	_	_
+16	словно	словно	SCONJ	_	_	22	mark	_	_
+17	приложение	приложение	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	22	nsubj	_	_
+18	телефонной	телефонный	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	книги	книга	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	17	nmod	_	_
+20	на	на	ADP	_	_	21	case	_	_
+21	смартфоне	смартфон	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	19	nmod	_	_
+22	соединяет	соединять	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+23	номер	номер	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	22	obj	_	_
+24	телефона	телефон	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	23	nmod	_	_
+25	и	и	CCONJ	_	_	26	cc	_	_
+26	имя	имя	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	23	conj	_	_
+27	человека	человек	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	26	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No
+
+# sent_id = rs25
+# text = Спрашиваем  , но на самом деле запрашиваем IP-адрес Доки.
+1	Спрашиваем	спрашивать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=First|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	,	,	PUNCT	_	_	7	punct	_	_
+3	но	но	CCONJ	_	_	7	cc	_	_
+4	на	на	ADP	_	_	6	case	_	_
+5	самом	самом	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	деле	дело	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	7	obl	_	_
+7	запрашиваем	запрашивать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=First|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+8	IP	ip	PROPN	_	Foreign=Yes	10	compound	_	SpaceAfter=No
+9	-	-	PROPN	_	Foreign=Yes	10	punct	_	SpaceAfter=No
+10	адрес	адрес	PROPN	_	Foreign=Yes	7	obj	_	_
+11	Доки	дока	PROPN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No
+
+# sent_id = rs26
+# text = Это свойство делает его идеальным для чтения людьми документов (веб-сайтов) во всемирной паутине.
+1	Это	это	DET	_	Case=Nom|Gender=Neut|Number=Sing	2	det	_	_
+2	свойство	свойство	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	делает	делать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=Third|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	его	его	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=Third	3	obj	_	_
+5	идеальным	идеальный	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	3	xcomp	_	_
+6	для	для	ADP	_	_	7	case	_	_
+7	чтения	чтение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	5	obl	_	_
+8	людьми	человек	NOUN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	7	nmod	_	_
+9	документов	документ	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	nmod	_	_
+10	(	(	PUNCT	_	_	13	punct	_	SpaceAfter=No
+11	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	13	compound	_	SpaceAfter=No
+12	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	13	punct	_	SpaceAfter=No
+13	сайтов	сайтов	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	appos	_	SpaceAfter=No
+14	)	)	PUNCT	_	_	13	punct	_	_
+15	во	в	ADP	_	_	17	case	_	_
+16	всемирной	всемирный	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	паутине	паутина	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No
+
+# sent_id = rs27
+# text = - Что такое URL-адрес?
+1	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	2	punct	_	_
+2	Что	что	PRON	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	0	root	_	_
+3	такое	такой	DET	_	Case=Nom|Gender=Neut|Number=Sing	6	det	_	_
+4	URL	url	PROPN	_	Foreign=Yes	6	compound	_	SpaceAfter=No
+5	-	-	PROPN	_	Foreign=Yes	6	punct	_	SpaceAfter=No
+6	адрес	адрес	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	SpaceAfter=No
+7	?	?	PUNCT	_	_	2	punct	_	SpaceAfter=No
+
+# sent_id = rs28
+# text = С его помощью можно найти веб-сайт, картинку, файл и не только.
+1	С	с	ADP	_	_	3	case	_	_
+2	его	он	DET	_	_	3	det	_	_
+3	помощью	помощь	NOUN	_	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	4	obl	_	_
+4	можно	можно	ADV	_	Degree=Pos	0	root	_	_
+5	найти	найти	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	4	csubj	_	_
+6	веб	веб	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	8	compound	_	SpaceAfter=No
+7	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	8	punct	_	SpaceAfter=No
+8	сайт	сайт	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	картинку	картинка	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	файл	файл	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	8	conj	_	_
+13	и	и	CCONJ	_	_	15	cc	_	_
+14	не	не	PART	_	Polarity=Neg	15	advmod	_	_
+15	только	только	PART	_	_	8	conj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No
+
+# sent_id = rs29
+# text = -   — атрибут для XHTML-документов.
+1	-	-	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	punct	_	_
+2	—	—	PUNCT	_	_	3	punct	_	_
+3	атрибут	атрибут	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+4	для	для	ADP	_	_	7	case	_	_
+5	XHTML	xhtml	PROPN	_	Foreign=Yes	7	compound	_	SpaceAfter=No
+6	-	-	PROPN	_	Foreign=Yes	7	punct	_	SpaceAfter=No
+7	документов	документ	PROPN	_	Foreign=Yes	3	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No
