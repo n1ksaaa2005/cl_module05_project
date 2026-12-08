@@ -1,0 +1,6 @@
+*.csv -text
+*.py -text
+*.json -text
+*.conllu -text
+*.ipynb -text
+*.md -text
