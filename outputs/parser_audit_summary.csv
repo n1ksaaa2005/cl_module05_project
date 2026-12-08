@@ -1,0 +1,2 @@
+evaluation_convention,n_tokens,changed_tokens,UAS,LAS
+UPOS!=PUNCT; root included,57,3,0.9649122807017544,0.9473684210526315
