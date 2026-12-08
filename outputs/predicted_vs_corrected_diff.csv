@@ -1,0 +1,6 @@
+change,sentence_id,predicate_id,predicate,predicate_lemma,filler_id,filler,filler_lemma,path,path_signature,path_edges,role,relation_class
+CORRECTED_ONLY,d03,2,обработала,обработать,5,алгоритмом,алгоритм,2->5,2 -obl-> 5,1,obl,DIRECT
+PREDICTED_ONLY,d05,2,обсудила,обсудить,5,преподавателем,преподаватель,2->3->5,2 -obj-> 3 | 3 -nmod-> 5,2,nmod,MEDIATED
+CORRECTED_ONLY,d05,2,обсудила,обсудить,5,преподавателем,преподаватель,2->5,2 -obl-> 5,1,obl,DIRECT
+PREDICTED_ONLY,d09,2,работала,работать,6,лаборатории,лаборатория,2->4->6,2 -obl-> 4 | 4 -nmod-> 6,2,nmod,MEDIATED
+CORRECTED_ONLY,d09,2,работала,работать,6,лаборатории,лаборатория,2->6,2 -obl-> 6,1,obl,DIRECT

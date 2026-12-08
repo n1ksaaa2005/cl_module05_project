@@ -1,0 +1,2 @@
+change,sentence_id,predicate_id,predicate,predicate_lemma,filler_id,filler,filler_lemma,path,path_signature,path_edges,role,relation_class
+REMOVED,d01,2,сравнил,сравнить,3,методы,метод,2->3,2 -obj-> 3,1,obj,DIRECT

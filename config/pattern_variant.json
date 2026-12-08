@@ -1,0 +1,19 @@
+{
+  "predicate_upos": [
+    "VERB"
+  ],
+  "filler_upos": [
+    "NOUN",
+    "PROPN",
+    "PRON"
+  ],
+  "direct_deprels": [
+    "obj",
+    "obl",
+    "iobj"
+  ],
+  "effective_via": [
+    "conj"
+  ],
+  "max_edges": 1
+}
