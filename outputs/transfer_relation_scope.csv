@@ -1,0 +1,12 @@
+sentence_id,predicate_id,predicate,predicate_lemma,filler_id,filler,filler_lemma,path,path_signature,path_edges,role,relation_class
+tr01,2,исправил,исправить,3,рукопись,рукопись,2->3,2 -obj-> 3,1,obj,DIRECT
+tr02,2,передал,передать,3,аспиранту,аспиранту,2->3,2 -iobj-> 3,1,iobj,DIRECT
+tr02,2,передал,передать,4,словарь,словарь,2->4,2 -obj-> 4,1,obj,DIRECT
+tr03,2,изучил,изучить,3,документацию,документация,2->3,2 -obj-> 3,1,obj,DIRECT
+tr03,2,изучил,изучить,5,примеры,пример,2->3->5,2 -obj-> 3 | 3 -conj-> 5,2,conj,EFFECTIVE_DIRECT
+tr04,2,проверил,проверить,3,структуру,структура,2->3,2 -obj-> 3,1,obj,DIRECT
+tr04,2,проверил,проверить,4,словаря,словарь,2->3->4,2 -obj-> 3 | 3 -nmod-> 4,2,nmod,MEDIATED
+tr05,2,работали,работать,4,архивом,архив,2->4,2 -obl-> 4,1,obl,DIRECT
+tr07,2,изучил,изучить,3,структуру,структура,2->3,2 -obj-> 3,1,obj,DIRECT
+tr07,2,изучил,изучить,4,системы,система,2->3->4,2 -obj-> 3 | 3 -nmod-> 4,2,nmod,MEDIATED
+tr07,2,изучил,изучить,5,управления,управление,2->3->4->5,2 -obj-> 3 | 3 -nmod-> 4 | 4 -nmod-> 5,3,nmod,MEDIATED
