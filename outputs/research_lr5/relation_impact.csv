@@ -1,0 +1,88 @@
+sent_id,record_id,source_id,document_id,predicate_id,filler_id,predicted_class,corrected_class,predicted_path,corrected_path,predicted_role,corrected_role
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,15,21,MEDIATED,,15 <-nmod- 10 | 10 -acl:relcl-> 20 | 20 -obj-> 21,,obj,
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,15,23,MEDIATED,,15 <-nmod- 10 | 10 -acl:relcl-> 20 | 20 -conj-> 23,,conj,
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,20,17,MEDIATED,,20 <-acl:relcl- 10 | 10 -nmod-> 15 | 15 -obl-> 17,,obl,
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,20,23,,MEDIATED,,20 -obj-> 21 | 21 -nmod-> 23,,nmod
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,20,28,MEDIATED,MEDIATED,20 -conj-> 23 | 23 -advmod-> 24 | 24 -obl-> 28,20 -obl-> 30 | 30 -compound-> 28,obl,compound
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,20,29,MEDIATED,MEDIATED,20 -conj-> 23 | 23 -advmod-> 24 | 24 -obl-> 29,20 -obl-> 30 | 30 -punct-> 29,obl,punct
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,20,30,MEDIATED,DIRECT,20 -conj-> 23 | 23 -advmod-> 24 | 24 -obl-> 30,20 -obl-> 30,obl,obl
+rs01,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,20,32,,EFFECTIVE_DIRECT,,20 -obl-> 30 | 30 -conj-> 32,,conj
+rs02,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,2,9,MEDIATED,MEDIATED,2 -xcomp-> 3 | 3 -obl-> 9,2 -xcomp-> 3 | 3 -obl-> 11 | 11 -compound-> 9,obl,compound
+rs02,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,2,10,MEDIATED,MEDIATED,2 -xcomp-> 3 | 3 -obl-> 10,2 -xcomp-> 3 | 3 -obl-> 11 | 11 -punct-> 10,obl,punct
+rs02,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,3,9,DIRECT,MEDIATED,3 -obl-> 9,3 -obl-> 11 | 11 -compound-> 9,obl,compound
+rs02,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,3,10,DIRECT,MEDIATED,3 -obl-> 10,3 -obl-> 11 | 11 -punct-> 10,obl,punct
+rs03,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,17,14,DIRECT,MEDIATED,17 -obl-> 14,17 -obl-> 16 | 16 -compound-> 14,obl,compound
+rs03,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,17,15,DIRECT,MEDIATED,17 -obl-> 15,17 -obl-> 16 | 16 -punct-> 15,obl,punct
+rs03,rec_f7a56d720279,src_4046c4f63c9a,doc_fc6fe2c293fc,17,18,DIRECT,,17 -iobj-> 18,,iobj,
+rs05,rec_a2dd6e68c3bb,src_4046c4f63c9a,doc_4457861caa43,9,15,MEDIATED,,9 -obj-> 10 | 10 -nmod-> 11 | 11 -parataxis-> 15,,parataxis,
+rs05,rec_a2dd6e68c3bb,src_4046c4f63c9a,doc_4457861caa43,9,16,MEDIATED,,9 -obj-> 10 | 10 -nmod-> 11 | 11 -conj-> 16,,conj,
+rs06,rec_fec44225d77d,src_4046c4f63c9a,doc_1422a2a534a0,15,17,MEDIATED,MEDIATED,15 -obj-> 16 | 16 -nmod-> 17,15 -obj-> 16 | 16 -nmod-> 19 | 19 -compound-> 17,nmod,compound
+rs06,rec_fec44225d77d,src_4046c4f63c9a,doc_1422a2a534a0,15,18,MEDIATED,MEDIATED,15 -obj-> 16 | 16 -nmod-> 18,15 -obj-> 16 | 16 -nmod-> 19 | 19 -punct-> 18,nmod,punct
+rs09,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,4,10,MEDIATED,DIRECT,4 -obj-> 5 | 5 -nmod-> 8 | 8 -nmod-> 10,4 -obl-> 10,nmod,obl
+rs09,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,4,11,,MEDIATED,,4 -obl-> 10 | 10 -nmod-> 11,,nmod
+rs09,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,21,1,EFFECTIVE_DIRECT,MEDIATED,21 <-conj- 4 | 4 -nsubj-> 1,21 <-conj- 4 | 4 -nsubj-> 3 | 3 -compound-> 1,nsubj,compound
+rs09,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,21,2,EFFECTIVE_DIRECT,MEDIATED,21 <-conj- 4 | 4 -nsubj-> 2,21 <-conj- 4 | 4 -nsubj-> 3 | 3 -punct-> 2,nsubj,punct
+rs09,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,21,10,,EFFECTIVE_DIRECT,,21 <-conj- 4 | 4 -obl-> 10,,obl
+rs09,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,21,11,,MEDIATED,,21 <-conj- 4 | 4 -obl-> 10 | 10 -nmod-> 11,,nmod
+rs10,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,5,17,EFFECTIVE_DIRECT,MEDIATED,5 -conj-> 15 | 15 -obl-> 17,5 -conj-> 15 | 15 -obl-> 19 | 19 -compound-> 17,obl,compound
+rs10,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,5,18,EFFECTIVE_DIRECT,MEDIATED,5 -conj-> 15 | 15 -obl-> 18,5 -conj-> 15 | 15 -obl-> 19 | 19 -punct-> 18,obl,punct
+rs10,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,11,17,MEDIATED,,11 <-conj- 5 | 5 -conj-> 15 | 15 -obl-> 17,,obl,
+rs10,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,11,18,MEDIATED,,11 <-conj- 5 | 5 -conj-> 15 | 15 -obl-> 18,,obl,
+rs10,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,15,17,DIRECT,MEDIATED,15 -obl-> 17,15 -obl-> 19 | 19 -compound-> 17,obl,compound
+rs10,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,15,18,DIRECT,MEDIATED,15 -obl-> 18,15 -obl-> 19 | 19 -punct-> 18,obl,punct
+rs11,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,8,12,MEDIATED,MEDIATED,8 -obj-> 9 | 9 -appos-> 12,8 -obj-> 9 | 9 -appos-> 14 | 14 -compound-> 12,appos,compound
+rs11,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,8,13,MEDIATED,MEDIATED,8 -obj-> 9 | 9 -nmod-> 13,8 -obj-> 9 | 9 -appos-> 14 | 14 -punct-> 13,nmod,punct
+rs11,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,8,14,MEDIATED,MEDIATED,8 -obj-> 9 | 9 -nmod-> 14,8 -obj-> 9 | 9 -appos-> 14,nmod,appos
+rs13,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,5,2,DIRECT,MEDIATED,5 -obl-> 2,5 -obl-> 4 | 4 -compound-> 2,obl,compound
+rs13,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,5,3,DIRECT,MEDIATED,5 -obl-> 3,5 -obl-> 4 | 4 -punct-> 3,obl,punct
+rs13,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,5,4,,DIRECT,,5 -obl-> 4,,obl
+rs14,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,6,9,MEDIATED,MEDIATED,6 -obl-> 8 | 8 -nmod-> 9,6 -obl-> 8 | 8 -nmod-> 11 | 11 -compound-> 9,nmod,compound
+rs14,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,6,10,MEDIATED,MEDIATED,6 -obl-> 8 | 8 -nmod-> 10,6 -obl-> 8 | 8 -nmod-> 11 | 11 -punct-> 10,nmod,punct
+rs14,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,6,13,EFFECTIVE_DIRECT,MEDIATED,6 -obl-> 8 | 8 -conj-> 13,6 -obl-> 8 | 8 -nmod-> 11 | 11 -conj-> 13,conj,conj
+rs15,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,7,9,MEDIATED,MEDIATED,7 -obj-> 8 | 8 -nmod-> 9,7 -obj-> 8 | 8 -nmod-> 11 | 11 -compound-> 9,nmod,compound
+rs15,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,7,10,MEDIATED,MEDIATED,7 -obj-> 8 | 8 -nmod-> 10,7 -obj-> 8 | 8 -nmod-> 11 | 11 -punct-> 10,nmod,punct
+rs15,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,13,18,MEDIATED,,13 -obl-> 15 | 15 -appos-> 17 | 17 -nmod-> 18,,nmod,
+rs15,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,13,19,MEDIATED,,13 -obl-> 15 | 15 -appos-> 17 | 17 -nmod-> 19,,nmod,
+rs15,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,22,18,MEDIATED,,22 <-amod- 23 | 23 <-conj- 17 | 17 -nmod-> 18,,nmod,
+rs15,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,22,19,MEDIATED,,22 <-amod- 23 | 23 <-conj- 17 | 17 -nmod-> 19,,nmod,
+rs16,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,13,20,DIRECT,,13 -obl-> 20,,obl,
+rs16,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,13,21,DIRECT,MEDIATED,13 -obl-> 21,13 <-acl:relcl- 10 | 10 <-conj- 6 | 6 -conj-> 21,obl,conj
+rs17,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,15,7,MEDIATED,,15 -obl-> 4 | 4 -nmod-> 6 | 6 -nmod-> 7,,nmod,
+rs17,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,15,8,MEDIATED,,15 -obl-> 4 | 4 -nmod-> 6 | 6 -nmod-> 8,,nmod,
+rs18,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,7,4,,MEDIATED,,7 -obj-> 6 | 6 -compound-> 4,,compound
+rs18,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,7,5,,MEDIATED,,7 -obj-> 6 | 6 -punct-> 5,,punct
+rs20,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,14,2,MEDIATED,MEDIATED,14 -obj-> 1 | 1 -nmod-> 2,14 -obj-> 1 | 1 -nmod-> 4 | 4 -compound-> 2,nmod,compound
+rs20,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,14,3,MEDIATED,MEDIATED,14 -obj-> 1 | 1 -nmod-> 3,14 -obj-> 1 | 1 -nmod-> 4 | 4 -punct-> 3,nmod,punct
+rs20,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,14,5,MEDIATED,MEDIATED,14 -obj-> 1 | 1 -nmod-> 5,14 -obj-> 1 | 1 -nmod-> 4 | 4 -nmod-> 5,nmod,nmod
+rs20,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,14,7,MEDIATED,,14 -obj-> 1 | 1 -nmod-> 5 | 5 -conj-> 7,,conj,
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,5,10,MEDIATED,,5 <-acl- 3 | 3 <-nmod- 2 | 2 -conj-> 10,,conj,
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,12,10,EFFECTIVE_DIRECT,,12 -obl-> 2 | 2 -conj-> 10,,conj,
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,12,15,EFFECTIVE_DIRECT,MEDIATED,12 -obj-> 13 | 13 -conj-> 15,12 -obj-> 13 | 13 -appos-> 17 | 17 -compound-> 15,conj,compound
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,12,16,EFFECTIVE_DIRECT,MEDIATED,12 -obj-> 13 | 13 -conj-> 16,12 -obj-> 13 | 13 -appos-> 17 | 17 -punct-> 16,conj,punct
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,12,17,EFFECTIVE_DIRECT,MEDIATED,12 -obj-> 13 | 13 -conj-> 17,12 -obj-> 13 | 13 -appos-> 17,conj,appos
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,12,19,MEDIATED,MEDIATED,12 -obj-> 13 | 13 -nmod-> 19,12 -obj-> 13 | 13 -appos-> 17 | 17 -nmod-> 19,nmod,nmod
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,12,21,MEDIATED,,12 -obj-> 13 | 13 -nmod-> 19 | 19 -conj-> 21,,conj,
+rs21,rec_6370fe14655d,src_a662da7d99aa,doc_4f0ca7e61446,12,25,MEDIATED,,12 -obj-> 13 | 13 -nmod-> 19 | 19 -conj-> 25,,conj,
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,7,8,DIRECT,MEDIATED,7 -obj-> 8,7 -obj-> 10 | 10 -compound-> 8,obj,compound
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,7,9,DIRECT,MEDIATED,7 -obj-> 9,7 -obj-> 10 | 10 -punct-> 9,obj,punct
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,7,13,DIRECT,MEDIATED,7 -obl-> 13,7 -obl-> 14 | 14 -amod-> 12 | 12 -iobj-> 13,obl,iobj
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,7,14,DIRECT,DIRECT,7 -iobj-> 14,7 -obl-> 14,iobj,obl
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,12,4,MEDIATED,MEDIATED,12 <-amod- 13 | 13 <-obl- 7 | 7 <-acl:relcl- 4,12 <-amod- 14 | 14 <-obl- 7 | 7 <-acl:relcl- 4,root,root
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,12,6,MEDIATED,MEDIATED,12 <-amod- 13 | 13 <-obl- 7 | 7 -nsubj-> 6,12 <-amod- 14 | 14 <-obl- 7 | 7 -nsubj-> 6,nsubj,nsubj
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,12,8,MEDIATED,,12 <-amod- 13 | 13 <-obl- 7 | 7 -obj-> 8,,obj,
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,12,9,MEDIATED,,12 <-amod- 13 | 13 <-obl- 7 | 7 -obj-> 9,,obj,
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,12,10,MEDIATED,MEDIATED,12 <-amod- 13 | 13 <-obl- 7 | 7 -obj-> 10,12 <-amod- 14 | 14 <-obl- 7 | 7 -obj-> 10,obj,obj
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,12,13,,DIRECT,,12 -iobj-> 13,,iobj
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,12,14,MEDIATED,,12 <-amod- 13 | 13 <-obl- 7 | 7 -iobj-> 14,,iobj,
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,22,8,MEDIATED,MEDIATED,22 <-advcl- 7 | 7 -obj-> 8,22 <-advcl- 7 | 7 -obj-> 10 | 10 -compound-> 8,obj,compound
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,22,9,MEDIATED,MEDIATED,22 <-advcl- 7 | 7 -obj-> 9,22 <-advcl- 7 | 7 -obj-> 10 | 10 -punct-> 9,obj,punct
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,22,13,MEDIATED,,22 <-advcl- 7 | 7 -obl-> 13,,obl,
+rs24,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,22,14,MEDIATED,MEDIATED,22 <-advcl- 7 | 7 -iobj-> 14,22 <-advcl- 7 | 7 -obl-> 14,iobj,obl
+rs25,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,1,8,EFFECTIVE_DIRECT,MEDIATED,1 -conj-> 7 | 7 -obj-> 8,1 -conj-> 7 | 7 -obj-> 10 | 10 -compound-> 8,obj,compound
+rs25,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,1,9,EFFECTIVE_DIRECT,MEDIATED,1 -conj-> 7 | 7 -obj-> 9,1 -conj-> 7 | 7 -obj-> 10 | 10 -punct-> 9,obj,punct
+rs25,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,1,11,EFFECTIVE_DIRECT,MEDIATED,1 -conj-> 7 | 7 -obj-> 11,1 -conj-> 7 | 7 -obj-> 10 | 10 -nmod-> 11,obj,nmod
+rs25,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,7,8,DIRECT,MEDIATED,7 -obj-> 8,7 -obj-> 10 | 10 -compound-> 8,obj,compound
+rs25,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,7,9,DIRECT,MEDIATED,7 -obj-> 9,7 -obj-> 10 | 10 -punct-> 9,obj,punct
+rs25,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,7,11,DIRECT,MEDIATED,7 -obj-> 11,7 -obj-> 10 | 10 -nmod-> 11,obj,nmod
+rs28,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,5,6,DIRECT,MEDIATED,5 -obj-> 6,5 -obj-> 8 | 8 -compound-> 6,obj,compound
+rs28,rec_f7dcc074b4ee,src_a662da7d99aa,doc_ac523fd7a019,5,7,DIRECT,MEDIATED,5 -obj-> 7,5 -obj-> 8 | 8 -punct-> 7,obj,punct
